@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | Keystone Plumbing Co. — Denver Plumbing Experts</title>
+  <meta name="description" content="Keystone Plumbing Co. offers emergency repairs, drain cleaning, water heater installation, pipe replacement, and more in Denver, CO. Licensed, insured, 15 years of experience. Call (303) 555-0142.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0A1628',
+              800: '#0F1F3D',
+              700: '#15294F',
+              600: '#1B3A5C',
+              500: '#1E4D7B',
+            },
+            orange: {
+              500: '#F47920',
+              600: '#E06810',
+              700: '#C2550C',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white">
+
+  <!-- Emergency Banner -->
+  <div class="bg-orange-500 text-white text-center py-2.5 px-4 text-sm font-semibold tracking-wide">
+    <span class="inline-block animate-pulse mr-2">🔴</span> 24/7 Emergency Service Available — No After-Hours Fees &bull; <a href="tel:+13035550142" class="underline underline-offset-2 hover:text-white/90 font-bold">Call Now: (303) 555-0142</a>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white border-b border-gray-200 sticky top-0 z-50 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-10 h-10 bg-navy-900 rounded-lg flex items-center justify-center">
+            <svg class="w-6 h-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="text-lg lg:text-xl font-extrabold text-navy-900 tracking-tight">KEYSTONE</span>
+            <span class="block text-xs text-orange-500 font-semibold tracking-widest">PLUMBING CO.</span>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="index.html" class="text-gray-600 hover:text-navy-700 font-medium transition-colors">Home</a>
+          <a href="services.html" class="text-navy-700 font-semibold border-b-2 border-orange-500 pb-1">Services</a>
+          <a href="contact.html" class="text-gray-600 hover:text-navy-700 font-medium transition-colors">Contact</a>
+        </nav>
+        <div class="hidden md:flex items-center gap-4">
+          <a href="tel:+13035550142" class="text-navy-700 font-bold text-sm hover:text-orange-500 transition-colors">
+            <span class="inline-block mr-1">📞</span> (303) 555-0142
+          </a>
+          <a href="contact.html" class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2.5 rounded-lg font-semibold text-sm transition-colors shadow-md shadow-orange-500/25">
+            Schedule Service
+          </a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden text-navy-900 p-2" aria-label="Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-nav" class="md:hidden hidden pb-4 border-t border-gray-100 pt-3">
+        <nav class="flex flex-col gap-2">
+          <a href="index.html" class="px-3 py-2 rounded-lg text-gray-700 font-medium hover:bg-gray-50">Home</a>
+          <a href="services.html" class="px-3 py-2 rounded-lg bg-orange-50 text-orange-600 font-semibold">Services</a>
+          <a href="contact.html" class="px-3 py-2 rounded-lg text-gray-700 font-medium hover:bg-gray-50">Contact</a>
+          <a href="tel:+13035550142" class="px-3 py-2 rounded-lg text-navy-700 font-bold hover:bg-gray-50">📞 (303) 555-0142</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="bg-navy-900 py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-orange-500 font-semibold text-sm tracking-widest uppercase">Our Services</span>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-3 mb-4">Expert Plumbing Services in Denver</h1>
+          <p class="text-gray-300 text-lg leading-relaxed">From emergency repairs to full system upgrades, our licensed plumbers deliver quality workmanship you can count on.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="space-y-16 sm:space-y-24">
+
+          <!-- Emergency Repairs -->
+          <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div class="order-2 lg:order-1">
+              <div class="inline-flex items-center gap-2 bg-red-50 text-red-600 rounded-full px-3 py-1 text-sm font-semibold mb-4">
+                <span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span> 24/7 Emergency
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mb-4">Emergency Plumbing Repairs</h2>
+              <p class="text-gray-500 leading-relaxed mb-6">Plumbing emergencies don't wait for business hours — and neither do we. Our emergency team is on standby 24 hours a day, 7 days a week, ready to dispatch to your home or business within the hour.</p>
+              <ul class="space-y-3 mb-8">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Burst pipes &amp; major leaks</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Sewer line backups &amp; blockages</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Gas line leaks &amp; water heater failures</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Flooding &amp; water damage mitigation</span>
+                </li>
+              </ul>
+              <a href="contact.html" class="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-bold transition-colors shadow-md shadow-orange-500/25">
+                Schedule Emergency Service <span>&rarr;</span>
+              </a>
+            </div>
+            <div class="order-1 lg:order-2">
+              <div class="bg-navy-900 rounded-2xl p-8 text-center">
+                <div class="text-6xl mb-4">🔧</div>
+                <div class="text-orange-500 text-4xl font-black">&lt; 60 min</div>
+                <p class="text-white/70 mt-2">Average response time</p>
+                <div class="mt-6 pt-6 border-t border-white/10">
+                  <p class="text-white text-lg font-bold">No After-Hours Fees</p>
+                  <p class="text-white/60 text-sm mt-1">Same rates, day or night</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Drain Cleaning -->
+          <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div>
+              <div class="bg-gray-50 rounded-2xl p-8 text-center">
+                <div class="text-6xl mb-4">🪠</div>
+                <div class="text-navy-900 text-xl font-bold">Hydro-Jetting &amp; Camera Inspection</div>
+                <p class="text-gray-500 mt-2">State-of-the-art equipment for lasting results</p>
+              </div>
+            </div>
+            <div>
+              <div class="inline-flex items-center gap-2 bg-blue-50 text-blue-600 rounded-full px-3 py-1 text-sm font-semibold mb-4">
+                Most Requested
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mb-4">Drain Cleaning &amp; Unclogging</h2>
+              <p class="text-gray-500 leading-relaxed mb-6">Slow drains? Foul odors? Gurgling sounds? These are signs of a developing clog that could turn into a full blockage. We use hydro-jetting technology and video camera inspection to clear your drains right — the first time.</p>
+              <ul class="space-y-3 mb-8">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Kitchen sink &amp; garbage disposal clogs</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Bathroom sink, tub &amp; shower drains</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Main sewer line cleaning &amp; root removal</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Preventative maintenance plans available</span>
+                </li>
+              </ul>
+              <a href="contact.html" class="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-bold transition-colors shadow-md shadow-orange-500/25">
+                Schedule Service <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Water Heaters -->
+          <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div class="order-2 lg:order-1">
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mb-4">Water Heater Installation &amp; Repair</h2>
+              <p class="text-gray-500 leading-relaxed mb-6">Nothing disrupts your day like a cold shower. Whether you need a repair to get a few more years out of your current unit or it's time for a full replacement, we'll help you find the right solution.</p>
+              <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                <div class="bg-gray-50 rounded-xl p-4">
+                  <h4 class="font-bold text-navy-900">Tank Water Heaters</h4>
+                  <p class="text-gray-500 text-sm mt-1">Traditional 40–80 gallon units. Reliable, cost-effective, and easy to service.</p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-4">
+                  <h4 class="font-bold text-navy-900">Tankless Water Heaters</h4>
+                  <p class="text-gray-500 text-sm mt-1">On-demand hot water. Save space, energy, and never run out of hot water.</p>
+                </div>
+              </div>
+              <a href="contact.html" class="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-bold transition-colors shadow-md shadow-orange-500/25">
+                Schedule Service <span>&rarr;</span>
+              </a>
+            </div>
+            <div class="order-1 lg:order-2">
+              <div class="bg-navy-900 rounded-2xl p-8 text-center">
+                <div class="text-6xl mb-4">🔥</div>
+                <div class="text-orange-500 text-4xl font-black">15+ Years</div>
+                <p class="text-white/70 mt-2">Water heater experience</p>
+                <div class="mt-6 pt-6 border-t border-white/10">
+                  <p class="text-white text-lg font-bold">Free Estimates</p>
+                  <p class="text-white/60 text-sm mt-1">On new installations</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pipe Replacement -->
+          <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div>
+              <div class="bg-gray-50 rounded-2xl p-8 text-center">
+                <div class="text-6xl mb-4">🔩</div>
+                <div class="text-navy-900 text-xl font-bold">Copper, PEX &amp; PVC</div>
+                <p class="text-gray-500 mt-2">Modern materials for every application</p>
+              </div>
+            </div>
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mb-4">Pipe Repair &amp; Replacement</h2>
+              <p class="text-gray-500 leading-relaxed mb-6">Old galvanized pipes, corroded copper, or damaged PVC — we diagnose and replace failing pipes before they cause costly water damage. From a single leak to a whole-house repipe, we've got you covered.</p>
+              <ul class="space-y-3 mb-8">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Whole-house repiping</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Leak detection &amp; pinpoint repair</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Water line replacement from street to house</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-orange-500 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                  <span class="text-gray-600">Fixture supply lines &amp; shut-off valve upgrades</span>
+                </li>
+              </ul>
+              <a href="contact.html" class="inline-flex items-center gap-2 bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-bold transition-colors shadow-md shadow-orange-500/25">
+                Schedule Service <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section class="py-16 sm:py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900">Additional Services</h2>
+          <p class="text-gray-500 mt-3">We handle all aspects of residential and light commercial plumbing.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white rounded-xl p-6 border border-gray-200">
+            <h4 class="font-bold text-navy-900 text-lg">Fixture Installation</h4>
+            <p class="text-gray-500 text-sm mt-2">Faucets, sinks, toilets, showers, and garbage disposals. We install and warranty all major brands.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-gray-200">
+            <h4 class="font-bold text-navy-900 text-lg">Sump Pump Services</h4>
+            <p class="text-gray-500 text-sm mt-2">Installation, repair, and battery backup systems to keep your basement dry year-round.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-gray-200">
+            <h4 class="font-bold text-navy-900 text-lg">Water Filtration</h4>
+            <p class="text-gray-500 text-sm mt-2">Whole-house filtration systems, water softeners, and reverse osmosis for clean, great-tasting water.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-gray-200">
+            <h4 class="font-bold text-navy-900 text-lg">Gas Line Services</h4>
+            <p class="text-gray-500 text-sm mt-2">Gas line installation, leak detection, and repair for stoves, fireplaces, grills, and outdoor kitchens.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-gray-200">
+            <h4 class="font-bold text-navy-900 text-lg">Commercial Plumbing</h4>
+            <p class="text-gray-500 text-sm mt-2">Restaurants, retail spaces, and office buildings. Preventative maintenance and emergency response.</p>
+          </div>
+          <div class="bg-white rounded-xl p-6 border border-gray-200">
+            <h4 class="font-bold text-navy-900 text-lg">Inspection &amp; Diagnostics</h4>
+            <p class="text-gray-500 text-sm mt-2">Camera inspection, leak detection, and plumbing system audits for home buyers and sellers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Banner -->
+    <section class="bg-navy-900 py-14 sm:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-4">Upfront, Honest Pricing — Every Time</h2>
+        <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">We give you a clear, written quote before any work begins. No hidden fees, no pressure, no surprises.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="tel:+13035550142" class="inline-flex items-center justify-center gap-2 bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-colors shadow-lg shadow-orange-500/30">
+            📞 (303) 555-0142
+          </a>
+          <a href="contact.html" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-gray-100 text-navy-900 px-8 py-4 rounded-xl font-bold text-lg transition-colors">
+            Get a Free Estimate
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div>
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">
+              <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div class="leading-tight">
+              <span class="text-lg font-extrabold tracking-tight">KEYSTONE</span>
+              <span class="block text-xs text-orange-500 font-semibold tracking-widest">PLUMBING CO.</span>
+            </div>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">Family-run plumbing serving Denver, CO since 2010. Licensed, insured, and available 24/7 for emergencies.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Quick Links</h4>
+          <nav class="flex flex-col gap-2">
+            <a href="index.html" class="text-gray-400 hover:text-white transition-colors text-sm">Home</a>
+            <a href="services.html" class="text-gray-400 hover:text-white transition-colors text-sm">Services</a>
+            <a href="contact.html" class="text-gray-400 hover:text-white transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Services</h4>
+          <nav class="flex flex-col gap-2">
+            <a href="services.html" class="text-gray-400 hover:text-white transition-colors text-sm">Emergency Repairs</a>
+            <a href="services.html" class="text-gray-400 hover:text-white transition-colors text-sm">Drain Cleaning</a>
+            <a href="services.html" class="text-gray-400 hover:text-white transition-colors text-sm">Water Heaters</a>
+            <a href="services.html" class="text-gray-400 hover:text-white transition-colors text-sm">Pipe Replacement</a>
+          </nav>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-4">Contact Us</h4>
+          <div class="space-y-2 text-sm text-gray-400">
+            <p>📍 Denver, CO &amp; surrounding areas</p>
+            <p><a href="tel:+13035550142" class="hover:text-white transition-colors">📞 (303) 555-0142</a></p>
+            <p>🕐 Open 24/7 — Including Holidays</p>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 mt-10 pt-8 text-center text-gray-500 text-sm">
+        &copy; 2026 Keystone Plumbing Co. All rights reserved. Licensed &amp; Insured — CO License #PL-2010-08542
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const nav = document.getElementById('mobile-nav');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+    btn.addEventListener('click', () => {
+      nav.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
